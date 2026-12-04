@@ -11,7 +11,7 @@ Construo sistemas em que o cálculo fica em código testado e o modelo de lingua
 |---|---|
 | **AI Engineering** | LLM local tratado como componente com contrato: o código decide e valida, o modelo propõe ou narra. Kuro Inventory Pricing, Kuro Tracker e o benchmark próprio de modelos locais do Kuro Agentic Workflow. |
 | **LLM Orchestration** | Supervisor multiagente em LangGraph com workers locais e aprovação humana (Kuro Agentic Workflow); streaming, cancelamento e papéis configuráveis por preset (Kuro Tracker). |
-| **Context Engineering** | Manifestos de papel versionados como código (*prompt-as-code*), com protocolo de ativação, diretiva de evolução e registro do que foi medido, em um repositório privado (Kuro Context Engine; [↳ Ver Estudo de Caso de Arquitetura](https://github.com/Gabriel-nux/kuro-context-engine-showcase)). |
+| **Context Engineering** | Manifestos versionados como código (*Prompt-as-Code*) em 9 domínios, com anatomia fixa de 11 seções, 5 guardrails formais e registro do que foi medido; os manifestos são privados (Kuro Context Engine; [↳ Ver Estudo de Caso](https://github.com/Gabriel-nux/kuro-context-engine-case-study)). |
 | **Zero-Data Egress** | Propriedade testada, não promessa: processamento 100% no cliente, cliente de IA que só aceita loopback e recusa proxy e redirecionamento (Kuro SaaS, Kuro Inventory Pricing, Kuro Tracker). |
 
 ## Projetos & Estudos de Caso
@@ -24,8 +24,9 @@ Construo sistemas em que o cálculo fica em código testado e o modelo de lingua
 | **Kuro Tracker** | Finanças pessoais offline: totais, projeção e anomalias são funções puras; o Llama 3 local só narra os números | 210 testes; abertura de 9 s para 1 s medida | [↳ Arquitetura](https://github.com/Gabriel-nux/kuro-tracker-showcase) |
 | **Forno & Código** | E-commerce full-stack no ar: React 19 + TypeScript estrito com FSD, API Flask em camadas com JWT, PostgreSQL no Neon | 458 testes; Lighthouse 98–100 no celular | [↳ Demo](https://gabriel-nux.github.io/Forno-e-C-digo/) · [↳ Código](https://github.com/Gabriel-nux/Forno-e-C-digo) |
 | **Kuro Fighter** | Jogo de luta 2D em Java puro: simulação determinística em ponto fixo e multiplayer UDP lockstep sem servidor | 0 B alocados por frame; 50% de perda sem divergir | [↳ Arquitetura](https://github.com/Gabriel-nux/kuro-fighter-case-study) |
+| **Kuro Context Engine** | Contexto versionado como sistema de controle de assistentes de código: manifesto lido antes de agir e atualizado com o que foi executado e medido; garantia vem de testes, CI e histórico do Git | 9 domínios, 11 seções obrigatórias, 5 guardrails formais | [↳ Arquitetura](https://github.com/Gabriel-nux/kuro-context-engine-case-study) |
 | **Flappy Drone** | Jogo acessível do projeto de extensão do SENAI, para pessoas com deficiência intelectual, com física escrita à mão em JavaFX | 2,3 s de reação e 196 px de folga calibrados | [↳ Arquitetura](https://github.com/Gabriel-nux/flappy-drone-case-study) |
-| **Portfólio Web** | React 19, TypeScript estrito e Feature-Sliced Design verificada pelo Steiger, com um aquário em ASCII renderizado por um shader WebGL2 | 1 chamada de desenho por quadro; `axe-core` e CSP sem violações | [↳ Ao vivo](https://gabriel-nux.github.io/) · [↳ Código](https://github.com/Gabriel-nux/Gabriel-nux.github.io) |
+| **Portfólio Web** | React 19, TypeScript estrito e Feature-Sliced Design verificada pelo Steiger, com um aquário em ASCII renderizado por um shader WebGL2, câmera por capítulo ligada à rolagem e 102 competências ligadas aos projetos | 1 chamada de desenho por quadro; `axe-core` e CSP sem violações em 3 larguras | [↳ Ao vivo](https://gabriel-nux.github.io/) · [↳ Código](https://github.com/Gabriel-nux/Gabriel-nux.github.io) |
 
 O que ainda não está provado fica escrito em cada estudo de caso (teste em dois PCs do Kuro Fighter, dados reais no Kuro Inventory Pricing, campo com o público no Flappy Drone).
 
@@ -38,7 +39,7 @@ O que ainda não está provado fica escrito em cada estudo de caso (teste em doi
 | **Edge AI & Sistemas Determinísticos** | Ollama com Llama 3, LLaMA 3.1 8B e Qwen, LangGraph, Human-in-the-Loop, Claude API, Gemini API, LLaVA, LangChain, prompt engineering, benchmark de modelos locais, WhatsApp (Meta Cloud API), offline-first · funções puras testadas, ponto fixo, UDP lockstep, máquinas de estado, Java 25 |
 | **Front-end & Computação Gráfica** | HTML, CSS, TypeScript estrito, React 19, Feature-Sliced Design + Steiger, Tailwind CSS v4, Vite, Zod 4 (jitless, sem `eval`), Motion, Zustand, TanStack Query · WebGL2 / GLSL, Canvas 2D, JavaFX, CustomTkinter · acessibilidade WCAG, Core Web Vitals |
 | **AppSec** | Zero Trust, IAM e tokens, Privacy by Design (LGPD/GDPR), CSP sem `unsafe-eval`, CSRF, Argon2id, bcrypt, JWT, HMAC-SHA256, Ed25519, rate limiting, CORS, Zero-Data Egress, defesa contra prompt injection, Red Teaming, menor privilégio |
-| **Testes & Qualidade** | pytest, unittest, teste de mutação, Vitest e Testing Library, fuzzing de validadores, testes contra PostgreSQL real, Lighthouse, `axe-core`, análise estática (AST), pip-audit, npm audit |
+| **Testes & Qualidade** | pytest, unittest, teste de mutação, Vitest e Testing Library, fuzzing de validadores, testes contra PostgreSQL real, regressão de desempenho, Lighthouse, `axe-core`, análise estática (AST), pip-audit, npm audit |
 | **Infraestrutura & Redes** | Docker Compose, Linux, SSH (ufw, fail2ban), GitHub Actions (CI/CD), Dependabot, PyInstaller (onefile e onedir) e PyArmor, instaladores próprios em Python, VirtualBox, Render, Supabase · TCP/IP, Cisco IOS (VLAN, ACL, roteamento) |
 
 ## Contato
