@@ -44,6 +44,7 @@ O que ainda não está provado fica escrito em cada estudo de caso (teste em doi
 
 ## Contato
 * **E-mail:** berlofaspike@gmail.com
-* **LinkedIn:** [linkedin](https://www.linkedin.com/in/gabriel-berlofa-b65a31431/)
+* **LinkedIn:** [Gabriel Campos Berlofa](https://www.linkedin.com/in/gabriel-berlofa-b65a31431/)
+* **Portfólio:** [gabriel-nux.github.io](https://gabriel-nux.github.io/)
 
 <p align="center"><img src="./assets/banner_bottom_starry_south.gif" width="100%" alt="Noite Estrelada — Hemisfério Sul em ASCII" /></p>
