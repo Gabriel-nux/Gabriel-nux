@@ -16,17 +16,41 @@ Construo sistemas em que o cálculo fica em código testado e o modelo de lingua
 
 ## Projetos & Estudos de Caso
 
-| Projeto | O que é | Prova medida | Estudo de caso |
-|---|---|---|---|
-| **Kuro SaaS** | Ecossistema Edge/Cloud: ingestão em Polars com DLQ, processamento 100% no cliente e licenciamento Zero Trust por hardware (HMAC-SHA256) | 81 testes, CI contra PostgreSQL real | [↳ Arquitetura](https://github.com/Gabriel-nux/kuro-core-case-study) |
-| **Kuro Agentic Workflow** | Agentes que vigiam e testam a infraestrutura do Kuro SaaS fora do caminho dos clientes: ferramentas tipadas via SSH, aprovação humana para ação destrutiva, Red Team em banco sintético | 239 testes; benchmark próprio de modelos locais de 7 a 8B | [↳ Arquitetura](https://github.com/Gabriel-nux/kuro-agentic-workflow-case-study) |
-| **Kuro Inventory Pricing** | Motor B2B on-premise de precificação com LLaMA 3.1 8B local: o modelo pede até ±30% e o código recalcula em centavos entre piso e teto de margem; executável com OTA assinada em Ed25519 | 488 testes, mutação 43/43, 200 mil linhas em 5,5 s, 0 preços fora da faixa em 20 mil casos | [↳ Arquitetura](https://github.com/Gabriel-nux/kuro-inventory-pricing-vitrine) |
-| **Kuro Tracker** | Finanças pessoais offline: totais, projeção e anomalias são funções puras; o Llama 3 local só narra os números | 210 testes; abertura de 9 s para 1 s medida | [↳ Arquitetura](https://github.com/Gabriel-nux/kuro-tracker-showcase) |
-| **Forno & Código** | E-commerce full-stack no ar: React 19 + TypeScript estrito com FSD, API Flask em camadas com JWT, PostgreSQL no Neon | 458 testes; Lighthouse 98–100 no celular | [↳ Demo](https://gabriel-nux.github.io/Forno-e-C-digo/) · [↳ Código](https://github.com/Gabriel-nux/Forno-e-C-digo) |
-| **Kuro Fighter** | Jogo de luta 2D em Java puro: simulação determinística em ponto fixo e multiplayer UDP lockstep sem servidor | 0 B alocados por frame; 50% de perda sem divergir | [↳ Arquitetura](https://github.com/Gabriel-nux/kuro-fighter-case-study) |
-| **Kuro Context Engine** | Contexto versionado como sistema de controle de assistentes de código: manifesto lido antes de agir e atualizado com o que foi executado e medido; garantia vem de testes, CI e histórico do Git | 9 domínios, 11 seções obrigatórias, 5 guardrails formais | [↳ Arquitetura](https://github.com/Gabriel-nux/kuro-context-engine-showcase) |
-| **Flappy Drone** | Jogo acessível do projeto de extensão do SENAI, para pessoas com deficiência intelectual, com física escrita à mão em JavaFX | 2,3 s de reação e 196 px de folga calibrados | [↳ Arquitetura](https://github.com/Gabriel-nux/flappy-drone-case-study) |
-| **Portfólio Web** | React 19 e TypeScript estrito com Feature-Sliced Design verificada pelo Steiger 0.10 e Zod 4 `jitless` sob CSP estrita; aquário em ASCII renderizado por um shader WebGL2, câmera por capítulo ligada à rolagem e 102 competências ligadas aos 8 projetos | 1 chamada de desenho por quadro; 166 testes; `axe-core` 0 e CSP 0 em 3 larguras | [↳ Ao vivo](https://gabriel-nux.github.io/) · [↳ Código](https://github.com/Gabriel-nux/Gabriel-nux.github.io) |
+**Kuro SaaS** · [Arquitetura](https://github.com/Gabriel-nux/kuro-core-case-study)  
+Ecossistema Edge/Cloud: ingestão em Polars com DLQ, processamento 100% no cliente e licenciamento Zero Trust por hardware (HMAC-SHA256)  
+`81 testes` · `CI contra PostgreSQL real`
+
+**Kuro Agentic Workflow** · [Arquitetura](https://github.com/Gabriel-nux/kuro-agentic-workflow-case-study)  
+Agentes que vigiam e testam a infraestrutura do Kuro SaaS fora do caminho dos clientes: ferramentas tipadas via SSH, aprovação humana para ação destrutiva, Red Team em banco sintético  
+`239 testes` · `benchmark próprio de modelos locais de 7 a 8B`
+
+**Kuro Inventory Pricing** · [Arquitetura](https://github.com/Gabriel-nux/kuro-inventory-pricing-vitrine)  
+Motor B2B on-premise de precificação com LLaMA 3.1 8B local: o modelo pede até ±30% e o código recalcula em centavos entre piso e teto de margem; executável com OTA assinada em Ed25519  
+`488 testes` · `mutação 43/43` · `200 mil linhas em 5,5 s` · `0 preços fora da faixa em 20 mil casos`
+
+**Kuro Tracker** · [Arquitetura](https://github.com/Gabriel-nux/kuro-tracker-showcase)  
+Finanças pessoais offline: totais, projeção e anomalias são funções puras; o Llama 3 local só narra os números  
+`210 testes` · `abertura de 9 s para 1 s medida`
+
+**Forno & Código** · [Demo](https://gabriel-nux.github.io/Forno-e-C-digo/) · [Código](https://github.com/Gabriel-nux/Forno-e-C-digo)  
+E-commerce full-stack no ar: React 19 + TypeScript estrito com FSD, API Flask em camadas com JWT, PostgreSQL no Neon  
+`458 testes` · `Lighthouse 98–100 no celular`
+
+**Kuro Fighter** · [Arquitetura](https://github.com/Gabriel-nux/kuro-fighter-case-study)  
+Jogo de luta 2D em Java puro: simulação determinística em ponto fixo e multiplayer UDP lockstep sem servidor  
+`0 B alocados por frame` · `50% de perda sem divergir`
+
+**Kuro Context Engine** · [Arquitetura](https://github.com/Gabriel-nux/kuro-context-engine-showcase)  
+Contexto versionado como sistema de controle de assistentes de código: manifesto lido antes de agir e atualizado com o que foi executado e medido; garantia vem de testes, CI e histórico do Git  
+`9 domínios` · `11 seções obrigatórias` · `5 guardrails formais`
+
+**Flappy Drone** · [Arquitetura](https://github.com/Gabriel-nux/flappy-drone-case-study)  
+Jogo acessível do projeto de extensão do SENAI, para pessoas com deficiência intelectual, com física escrita à mão em JavaFX  
+`2,3 s de reação e 196 px de folga calibrados`
+
+**Portfólio Web** · [Ao vivo](https://gabriel-nux.github.io/) · [Código](https://github.com/Gabriel-nux/Gabriel-nux.github.io)  
+React 19 e TypeScript estrito com Feature-Sliced Design verificada pelo Steiger 0.10 e Zod 4 `jitless` sob CSP estrita; aquário em ASCII renderizado por um shader WebGL2, câmera por capítulo ligada à rolagem e 102 competências ligadas aos 8 projetos  
+`1 chamada de desenho por quadro` · `166 testes` · `axe-core 0 e CSP 0 em 3 larguras`
 
 O que ainda não está provado fica escrito em cada estudo de caso (teste em dois PCs do Kuro Fighter, dados reais no Kuro Inventory Pricing, campo com o público no Flappy Drone).
 
