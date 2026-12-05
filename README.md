@@ -5,6 +5,10 @@
 
 Construo sistemas em que o cálculo fica em código testado e o modelo de linguagem só propõe ou narra. Trabalho com arquitetura N-Tier, ingestão de dados que aguenta arquivo grande e dado sujo, segurança em nível de aplicação e IA que roda na máquina do usuário, sem o dado sair dela. Graduando em Análise e Desenvolvimento de Sistemas (SENAI).
 
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-gabriel--nux.github.io-161B22?style=flat-square&logo=googlechrome&logoColor=E6EDF3&labelColor=1E3A5F)](https://gabriel-nux.github.io/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-161B22?style=flat-square&logo=linkedin&logoColor=C9D1D9)](https://www.linkedin.com/in/gabriel-berlofa-b65a31431/) [![E-mail](https://img.shields.io/badge/E--mail-161B22?style=flat-square&logo=gmail&logoColor=C9D1D9)](mailto:berlofaspike@gmail.com)
+
+![Python](https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=C9D1D9) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-161B22?style=flat-square&logo=postgresql&logoColor=C9D1D9) ![TypeScript](https://img.shields.io/badge/TypeScript-161B22?style=flat-square&logo=typescript&logoColor=C9D1D9) ![React](https://img.shields.io/badge/React-161B22?style=flat-square&logo=react&logoColor=C9D1D9) ![WebGL](https://img.shields.io/badge/WebGL-161B22?style=flat-square&logo=webgl&logoColor=C9D1D9) ![Docker](https://img.shields.io/badge/Docker-161B22?style=flat-square&logo=docker&logoColor=C9D1D9)
+
 ## Skills em Destaque
 
 | Skill | Onde está provada |
