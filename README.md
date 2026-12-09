@@ -48,15 +48,19 @@ Jogo de luta 2D em Java puro: simulação determinística em ponto fixo e multip
 Contexto versionado como sistema de controle de assistentes de código: manifesto lido antes de agir e atualizado com o que foi executado e medido; garantia vem de testes, CI e histórico do Git  
 `9 domínios` · `11 seções obrigatórias` · `5 guardrails formais`
 
+**Kart Lap Timer (ESP32 + Web 3D)** · [Estudo de caso](https://github.com/Gabriel-nux/kart-lap-timer-showcase) · [App 3D ao vivo](https://gabriel-nux.github.io/kart-lap-timer-showcase/)  
+Cronômetro de kart GPS 100% embarcado em MicroPython: NEO-M8N a 10 Hz em UBX, cruzamento da linha por produto vetorial em inteiros de 10⁻⁷ grau e guia 3D com central no navegador que converte GIF em `.bin` igual byte a byte ao conversor em Python  
+`401 testes Python` · `mutação 146/146` · `222 Vitest` · `18–40 draw calls` · `32/32 casos do tracks.json em Python e Zod`
+
 **Flappy Drone** · [Arquitetura](https://github.com/Gabriel-nux/flappy-drone-case-study)  
 Jogo acessível do projeto de extensão do SENAI, para pessoas com deficiência intelectual, com física escrita à mão em JavaFX  
 `2,3 s de reação e 196 px de folga calibrados`
 
 **Portfólio Web** · [Ao vivo](https://gabriel-nux.github.io/) · [Código](https://github.com/Gabriel-nux/Gabriel-nux.github.io)  
-React 19 e TypeScript estrito com Feature-Sliced Design verificada pelo Steiger 0.10 e Zod 4 `jitless` sob CSP estrita; aquário em ASCII renderizado por um shader WebGL2, câmera por capítulo ligada à rolagem e 102 competências ligadas aos 8 projetos  
+React 19 e TypeScript estrito com Feature-Sliced Design verificada pelo Steiger 0.10 e Zod 4 `jitless` sob CSP estrita; aquário em ASCII renderizado por um shader WebGL2, câmera por capítulo ligada à rolagem e 108 competências ligadas aos 9 projetos  
 `1 chamada de desenho por quadro` · `166 testes` · `axe-core 0 e CSP 0 em 3 larguras`
 
-O que ainda não está provado fica escrito em cada estudo de caso (teste em dois PCs do Kuro Fighter, dados reais no Kuro Inventory Pricing, campo com o público no Flappy Drone).
+O que ainda não está provado fica escrito em cada estudo de caso (teste em dois PCs do Kuro Fighter, dados reais no Kuro Inventory Pricing, campo com o público no Flappy Drone, hardware físico no Kart Lap Timer, que ainda não rodou num ESP32 de verdade).
 
 ## Stack & Competências
 
@@ -65,9 +69,10 @@ O que ainda não está provado fica escrito em cada estudo de caso (teste em doi
 | **Arquitetura** | Edge & N-Tier, SaaS multi-tenant, padrão Supervisor (multiagente), reverse proxy e domínio próprio |
 | **Back-end & Dados** | Python, Java, FastAPI (SSE), Flask, SQLAlchemy, Pydantic, asyncio, multithreading, API REST, Gunicorn · Polars (ETL com lazy evaluation), DLQ, Circuit Breaker · PostgreSQL 16 (particionamento, papéis de privilégio mínimo, migrações versionadas), SQLite, Neon |
 | **Edge AI & Sistemas Determinísticos** | Ollama com Llama 3, LLaMA 3.1 8B e Qwen, LangGraph, Human-in-the-Loop, Claude API, Gemini API, LLaVA, LangChain, prompt engineering, benchmark de modelos locais, WhatsApp (Meta Cloud API), offline-first · funções puras testadas, ponto fixo, UDP lockstep, máquinas de estado, Java 25, C++ e Unreal Engine 5 |
-| **Front-end & Computação Gráfica** | HTML, CSS, TypeScript estrito, React 19, Feature-Sliced Design + Steiger, Tailwind CSS v4, Vite, Zod 4 (jitless, sem `eval`), Motion, Zustand, TanStack Query · WebGL2 / GLSL, Canvas 2D, JavaFX, CustomTkinter · acessibilidade WCAG, Core Web Vitals · OpenCV, NumPy e Pillow com ffmpeg (exportador de GIF em ASCII deste perfil) |
+| **Sistemas Embarcados** | MicroPython no ESP32, GPS u-blox em UBX-NAV-PVT, UART, I2C a 400 kHz e SPI, aritmética de ponto fixo contra `float32`, escrita atômica com `.bak`, compatibilidade de runtime verificada por AST (sem hardware físico ainda) |
+| **Front-end & Computação Gráfica** | HTML, CSS, TypeScript estrito, React 19, Feature-Sliced Design + Steiger, Tailwind CSS v4, Vite, Zod 4 (jitless, sem `eval`), Motion, Zustand, TanStack Query · WebGL2 / GLSL, Three.js com PBR procedural e `InstancedMesh`, decodificador GIF89a e dither Bayer 4×4 no navegador, Canvas 2D, JavaFX, CustomTkinter · acessibilidade WCAG, Core Web Vitals · OpenCV, NumPy e Pillow com ffmpeg (exportador de GIF em ASCII deste perfil) |
 | **AppSec** | Zero Trust, IAM e tokens, Privacy by Design (LGPD/GDPR), CSP sem `unsafe-eval`, CSRF, Argon2id, bcrypt, JWT, HMAC-SHA256, Ed25519, rate limiting, CORS, Zero-Data Egress, defesa contra prompt injection, Red Teaming, menor privilégio |
-| **Testes & Qualidade** | pytest, unittest, teste de mutação, Vitest e Testing Library, fuzzing de validadores, testes contra PostgreSQL real, regressão de desempenho, Lighthouse, `axe-core`, análise estática (AST), pip-audit, npm audit, Chrome headless com Puppeteer (auditoria de axe, CSP e chamadas de desenho) |
+| **Testes & Qualidade** | pytest, unittest, teste de mutação, Vitest e Testing Library, fuzzing de validadores, fuzz com oráculo independente, paridade Python ↔ TypeScript por fixture comum, testes contra PostgreSQL real, regressão de desempenho, Lighthouse, `axe-core`, análise estática (AST), pip-audit, npm audit, Chrome headless com Puppeteer (auditoria de axe, CSP e chamadas de desenho) |
 | **Infraestrutura & Redes** | Docker Compose, Linux, SSH (ufw, fail2ban), GitHub Actions (CI/CD), Dependabot, PyInstaller (onefile e onedir) e PyArmor, instaladores próprios em Python, VirtualBox, Render, Supabase · TCP/IP, Cisco IOS (VLAN, ACL, roteamento) · C# (.NET Framework) em launcher desktop com servidor HTTP e `Range` 206 |
 
 ## Contato
