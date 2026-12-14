@@ -56,9 +56,13 @@ Cronômetro de kart GPS 100% embarcado em MicroPython: NEO-M8N a 10 Hz em UBX, c
 Jogo acessível do projeto de extensão do SENAI, para pessoas com deficiência intelectual, com física escrita à mão em JavaFX  
 `2,3 s de reação e 196 px de folga calibrados`
 
+**Órbita (projeto pessoal)** · [Estudo de caso](https://github.com/Gabriel-nux/orbita-case-study)  
+Utilitário de desktop que uso no dia a dia, em C#/.NET 10 WPF: skins declarativas em JSON sem código dentro, controle de mídia pelo WinRT GSMTC, notas e agenda em SQLite e mini-HUD de telemetria lido do MSI Afterburner  
+`593 testes` · `69 MiB em repouso` · `menu radial p95 35,1 ms`
+
 **Portfólio Web** · [Ao vivo](https://gabriel-nux.github.io/) · [Código](https://github.com/Gabriel-nux/Gabriel-nux.github.io)  
-React 19 e TypeScript estrito com Feature-Sliced Design verificada pelo Steiger 0.10 e Zod 4 `jitless` sob CSP estrita; aquário em ASCII renderizado por um shader WebGL2, câmera por capítulo ligada à rolagem e 108 competências ligadas aos 9 projetos  
-`1 chamada de desenho por quadro` · `166 testes` · `axe-core 0 e CSP 0 em 3 larguras`
+React 19 e TypeScript estrito com Feature-Sliced Design verificada pelo Steiger 0.10 e Zod 4 `jitless` sob CSP estrita; aquário em ASCII renderizado por um shader WebGL2, câmera por capítulo ligada à rolagem e 110 competências ligadas aos 10 projetos  
+`1 chamada de desenho por quadro` · `170 testes` · `axe-core 0 e CSP 0 em 3 larguras`
 
 O que ainda não está provado fica escrito em cada estudo de caso (teste em dois PCs do Kuro Fighter, dados reais no Kuro Inventory Pricing, campo com o público no Flappy Drone, hardware físico no Kart Lap Timer, que ainda não rodou num ESP32 de verdade).
 
