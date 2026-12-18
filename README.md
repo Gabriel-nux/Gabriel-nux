@@ -40,9 +40,9 @@ Finanças pessoais offline: totais, projeção e anomalias são funções puras;
 E-commerce full-stack no ar: React 19 + TypeScript estrito com FSD, API Flask em camadas com JWT, PostgreSQL no Neon  
 `458 testes` · `Lighthouse 98–100 no celular`
 
-**Kuro Fighter** · [Arquitetura](https://github.com/Gabriel-nux/kuro-fighter-case-study)  
-Jogo de luta 2D em Java puro: simulação determinística em ponto fixo e multiplayer UDP lockstep sem servidor  
-`0 B alocados por frame` · `50% de perda sem divergir`
+**Kuro Fighter 2.0** · [Arquitetura](https://github.com/Gabriel-nux/kuro-fighter-case-study) · [Download v2.0.0](https://github.com/Gabriel-nux/kuro-fighter-case-study/releases/tag/v2.0.0)  
+Jogo de luta 2D com motor híbrido próprio em Java 22+ e Java2D: simulação determinística em ponto fixo a 60 Hz separada do render HD, online UDP lockstep e replays determinísticos; 9 lutadores, 9 arenas com plataformas, 36 visuais, Modo História e Treino F1; distribuído com `kuro_data.pak` (SHA-256), ProGuard e instalador Inno Setup  
+`0,0 B/frame` · `áudio 0 B` · `replay de 3,5 KB` · `1.304 testes Java + 92 Python` · `soak de 1.000 lutas`
 
 **Kuro Context Engine** · [Arquitetura](https://github.com/Gabriel-nux/kuro-context-engine-showcase)  
 Contexto versionado como sistema de controle de assistentes de código: manifesto lido antes de agir e atualizado com o que foi executado e medido; garantia vem de testes, CI e histórico do Git  
