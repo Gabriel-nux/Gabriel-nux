@@ -62,7 +62,7 @@ Utilitário de desktop que uso no dia a dia, em C#/.NET 10 WPF: skins declarativ
 
 **Kuro Veil** · [Página do projeto](https://gabriel-nux.github.io/projeto/kuro-veil/) · [Código](https://github.com/Gabriel-nux/kuro-veil)  
 CLI offline só com a biblioteca padrão do Python: mascara dados pessoais e credenciais antes de o texto sair da máquina e restaura os originais depois  
-`2.618 testes` · `26 detectores, 40 no modo estrito` · `p95 de 27,2 ms em 50 KB` · `0 dependências em execução` · `zero egress verificado por AST`
+`3.588 testes` · `26 detectores, 40 no modo estrito` · `p95 de 25,9 ms em 50 KB` · `0 dependências em execução` · `zero egress verificado por AST`
 
 **Portfólio Web** · [Ao vivo](https://gabriel-nux.github.io/) · [Código](https://github.com/Gabriel-nux/Gabriel-nux.github.io)  
 React 19 e TypeScript estrito com Feature-Sliced Design verificada pelo Steiger 0.10 e Zod 4 `jitless` sob CSP estrita; aquário em ASCII renderizado por um shader WebGL2, câmera por capítulo ligada à rolagem e 113 competências ligadas aos 10 projetos  
