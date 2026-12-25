@@ -16,7 +16,7 @@ Construo sistemas em que o cálculo fica em código testado e o modelo de lingua
 | **AI Engineering** | LLM local tratado como componente com contrato: o código decide e valida, o modelo propõe ou narra. Kuro Inventory Pricing, Kuro Tracker e o benchmark próprio de modelos locais do Kuro Agentic Workflow. |
 | **LLM Orchestration** | Supervisor multiagente em LangGraph com workers locais e aprovação humana (Kuro Agentic Workflow); streaming, cancelamento e papéis configuráveis por preset (Kuro Tracker). |
 | **Context Engineering** | Manifestos versionados como código (*Prompt-as-Code*) em 9 domínios, com anatomia fixa de 11 seções, 5 guardrails formais e registro do que foi medido; os manifestos são privados (Kuro Context Engine; [↳ Ver Estudo de Caso](https://github.com/Gabriel-nux/kuro-context-engine-showcase)). |
-| **Zero-Data Egress** | Propriedade testada, não promessa: processamento 100% no cliente, cliente de IA que só aceita loopback e recusa proxy e redirecionamento (Kuro SaaS, Kuro Inventory Pricing, Kuro Tracker). |
+| **Zero-Data Egress** | Propriedade testada, não promessa: processamento 100% no cliente, cliente de IA que só aceita loopback e recusa proxy e redirecionamento (Kuro SaaS, Kuro Inventory Pricing, Kuro Tracker, Kuro Veil). |
 
 ## Projetos & Estudos de Caso
 
@@ -59,6 +59,10 @@ Jogo acessível do projeto de extensão do SENAI, para pessoas com deficiência 
 **Órbita (projeto pessoal)** · [Estudo de caso](https://github.com/Gabriel-nux/orbita-case-study)  
 Utilitário de desktop que uso no dia a dia, em C#/.NET 10 WPF: skins declarativas em JSON sem código dentro, controle de mídia pelo WinRT GSMTC, notas e agenda em SQLite e mini-HUD de telemetria lido do MSI Afterburner  
 `593 testes` · `69 MiB em repouso` · `menu radial p95 35,1 ms`
+
+**Kuro Veil** · [Código](https://github.com/Gabriel-nux/kuro-veil)  
+CLI e console offline em Python, só com a biblioteca padrão, que mascaram dados pessoais e credenciais em logs, CSVs e dumps SQL antes de o texto sair da máquina e devolvem os originais depois; validação por dígito verificador, Luhn e Mod-97 e vault local por tarefa  
+`2.618 testes` · `26 detectores, 40 no modo estrito` · `p95 de 27,2 ms em 50 KB` · `0 dependências em execução`
 
 **Portfólio Web** · [Ao vivo](https://gabriel-nux.github.io/) · [Código](https://github.com/Gabriel-nux/Gabriel-nux.github.io)  
 React 19 e TypeScript estrito com Feature-Sliced Design verificada pelo Steiger 0.10 e Zod 4 `jitless` sob CSP estrita; aquário em ASCII renderizado por um shader WebGL2, câmera por capítulo ligada à rolagem e 113 competências ligadas aos 10 projetos  
