@@ -60,9 +60,9 @@ Jogo acessível do projeto de extensão do SENAI, para pessoas com deficiência 
 Utilitário de desktop que uso no dia a dia, em C#/.NET 10 WPF: skins declarativas em JSON sem código dentro, controle de mídia pelo WinRT GSMTC, notas e agenda em SQLite e mini-HUD de telemetria lido do MSI Afterburner  
 `593 testes` · `69 MiB em repouso` · `menu radial p95 35,1 ms`
 
-**Kuro Veil** · [Código](https://github.com/Gabriel-nux/kuro-veil)  
+**Kuro Veil** · [Página do projeto](https://gabriel-nux.github.io/projeto/kuro-veil/) · [Código](https://github.com/Gabriel-nux/kuro-veil)  
 CLI e console offline em Python, só com a biblioteca padrão, que mascaram dados pessoais e credenciais em logs, CSVs e dumps SQL antes de o texto sair da máquina e devolvem os originais depois; validação por dígito verificador, Luhn e Mod-97 e vault local por tarefa  
-`2.618 testes` · `26 detectores, 40 no modo estrito` · `p95 de 27,2 ms em 50 KB` · `0 dependências em execução`
+`2.618 testes` · `26 detectores, 40 no modo estrito` · `p95 de 27,2 ms em 50 KB` · `0 dependências em execução` · `zero egress verificado por AST`
 
 **Portfólio Web** · [Ao vivo](https://gabriel-nux.github.io/) · [Código](https://github.com/Gabriel-nux/Gabriel-nux.github.io)  
 React 19 e TypeScript estrito com Feature-Sliced Design verificada pelo Steiger 0.10 e Zod 4 `jitless` sob CSP estrita; aquário em ASCII renderizado por um shader WebGL2, câmera por capítulo ligada à rolagem e 113 competências ligadas aos 10 projetos  
