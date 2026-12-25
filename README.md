@@ -61,7 +61,7 @@ Utilitário de desktop que uso no dia a dia, em C#/.NET 10 WPF: skins declarativ
 `593 testes` · `69 MiB em repouso` · `menu radial p95 35,1 ms`
 
 **Kuro Veil** · [Página do projeto](https://gabriel-nux.github.io/projeto/kuro-veil/) · [Código](https://github.com/Gabriel-nux/kuro-veil)  
-CLI e console offline em Python, só com a biblioteca padrão, que mascaram dados pessoais e credenciais em logs, CSVs e dumps SQL antes de o texto sair da máquina e devolvem os originais depois; validação por dígito verificador, Luhn e Mod-97 e vault local por tarefa  
+CLI offline só com a biblioteca padrão do Python: mascara dados pessoais e credenciais antes de o texto sair da máquina e restaura os originais depois  
 `2.618 testes` · `26 detectores, 40 no modo estrito` · `p95 de 27,2 ms em 50 KB` · `0 dependências em execução` · `zero egress verificado por AST`
 
 **Portfólio Web** · [Ao vivo](https://gabriel-nux.github.io/) · [Código](https://github.com/Gabriel-nux/Gabriel-nux.github.io)  
